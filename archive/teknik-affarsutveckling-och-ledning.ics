@@ -461,13 +461,13 @@ BEGIN:VEVENT
 DTSTART:20261208T081500Z
 DTEND:20261208T110000Z
 UID:2985505ab88e7086cd14c583.53097f@timeedit-arkiv
-DTSTAMP:20261019T222858Z
-LAST-MODIFIED:20261019T222858Z
+DTSTAMP:20261128T202026Z
+LAST-MODIFIED:20261128T202026Z
 URL:https://link.mazemap.com/zNWgHN9c
 SUMMARY:I5\, Teknik\, affärsutveckling och ledning.  \, Föreläsning
 LOCATION:Plats: 80121\, Ångström
-DESCRIPTION:F5 \nHitachi Energy Visit \nKarta: https://link.mazemap.com/zN
- WgHN9c\nID 4145332
+DESCRIPTION:F5 \nExtra session for a missed mandatory tasks \nKarta: https
+ ://link.mazemap.com/zNWgHN9c\nID 4145332
 X-FEED:Kursschema
 X-COURSE:Teknik\, affärsutveckling och ledning
 X-BASE-UID:2985505ab88e7086cd14c583@timeedit-arkiv
